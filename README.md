@@ -2,7 +2,7 @@
 
 **Power BI & SQL Developer | Consultant at KPMG | Bengaluru, India**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square)](https://pavankumarm1998.github.io/PavanKumar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square)](https://pavankumarm1998.github.io/PavanKumar-Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/pavankumar-data-analyst)
 [![Email](https://img.shields.io/badge/Email-444444?style=flat-square)](mailto:pavankumar.m1432@gmail.com)
 
